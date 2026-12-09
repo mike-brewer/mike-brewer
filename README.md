@@ -40,7 +40,7 @@ Projects include:
 - **OneShot Saturator** — Digital audio saturation and signal processing.
 - **Dice Roller** — Physics-based 3D dice simulation.
 
-OneShot Software also encompasses reusable UI components, utility libraries, digital signal processing libraries, and application templates.
+OneShot Software also encompasses reusable UI components, utility libraries, digital signal processing libraries, and application templates, supported by a centralized monorepo architecture and automated distribution infrastructure.
 
 ## Published Libraries
 
@@ -48,21 +48,36 @@ OneShot Software also encompasses reusable UI components, utility libraries, dig
 
 [![npm version](https://img.shields.io/npm/v/@oneshot-software/ui)](https://www.npmjs.com/package/@oneshot-software/ui)
 [![npm downloads](https://img.shields.io/npm/dm/@oneshot-software/ui)](https://www.npmjs.com/package/@oneshot-software/ui)
+[![GitHub Packages](https://img.shields.io/badge/GitHub-Packages-181717?logo=github)](https://github.com/mike-brewer?tab=packages)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/mike-brewer/oneshot-software-ui/blob/main/LICENSE)
 
 An open-source React and TypeScript component library designed for building consistent, reusable, and customizable application interfaces.
 
-The library features:
+**Library features:**
 
 - Reusable UI components, including inputs, buttons, sliders, dialogs, menus, tabs, toolbars, and notifications.
 - SCSS-based styling with centralized design tokens and reusable mixins.
-- Accessible interaction patterns, keyboard navigation, and overlay management.
+- Keyboard navigation, accessible interaction patterns, and centralized overlay management.
+- Reusable React hooks, utility functions, and UI primitives.
 - TypeScript declarations and modular component exports.
-- Independent npm distribution and automated showcase deployment.
+- Interactive component playground and demonstrations.
+
+**Development and distribution:**
+
+- Centralized monorepo development with independently versioned packages.
+- Public distribution through npm and GitHub Packages.
+- Automated package building and publishing through GitHub Actions.
+- Standalone public source repository with automated GitHub Pages deployment.
+- MIT-licensed source code.
 
 **Installation:** `npm install @oneshot-software/ui`
 
-[Source Code](https://github.com/mike-brewer/oneshot-software-ui) · [Interactive Showcase](https://mike-brewer.github.io/oneshot-software-ui/) · [npm Package](https://www.npmjs.com/package/@oneshot-software/ui)
+| Resource | Link |
+| --- | --- |
+| Source Code | [GitHub Repository](https://github.com/mike-brewer/oneshot-software-ui) |
+| Live Demo | [Interactive Component Showcase](https://mike-brewer.github.io/oneshot-software-ui/) |
+| npm | [@oneshot-software/ui](https://www.npmjs.com/package/@oneshot-software/ui) |
+| GitHub Packages | [@mike-brewer/oneshot-software-ui](https://github.com/mike-brewer?tab=packages) |
 
 ## Technical Skills
 
@@ -73,8 +88,9 @@ The library features:
 | Application Development | Tauri, Node.js, JUCE |
 | Data & Analytics | Tableau, Snowflake, Excel |
 | Developer Tools | Git, GitHub, VS Code, Vite, npm, pnpm, CMake |
-| DevOps | GitHub Actions, CI/CD, GitHub Pages, Build & Release Automation |
-| Software Architecture | Component Libraries, Design Systems, Monorepos, Package Distribution |
+| DevOps & CI/CD | GitHub Actions, GitHub Pages, Automated Builds, Release Management |
+| Package Distribution | npm Registry, GitHub Packages, Semantic Versioning |
+| Software Architecture | Component Libraries, Design Systems, Monorepos, Modular Architecture |
 
 ## Education
 
@@ -87,3 +103,4 @@ The library features:
 - [GitHub](https://github.com/mike-brewer)
 - [LinkedIn](https://www.linkedin.com/in/mike-w-brewer/)
 - [npm Organization](https://www.npmjs.com/org/oneshot-software)
+- [GitHub Packages](https://github.com/mike-brewer?tab=packages)
